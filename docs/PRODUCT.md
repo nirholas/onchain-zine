@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Lay out a miniature multi-page text zine with deterministic compact encoding.
+Wrap text in a hashed JSON envelope (`content` plus a fixed `render` label) and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does no pagination, layout or compact encoding.
 
 ## User flow
 

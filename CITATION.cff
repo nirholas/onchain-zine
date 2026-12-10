@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "onchain-zine"
-abstract: "Lay out a miniature multi-page text zine with deterministic compact encoding."
+abstract: "Static browser tool that wraps text in a SHA-256 hashed JSON envelope (content plus a fixed render label) with a 4,096-byte Solana v1 meter. It does no pagination, layout or compact encoding: the JSON is indented and createdAt varies per run."
 repository-code: "https://github.com/nirholas/onchain-zine"
-url: "https://three.ws"
+url: "https://nirholas.github.io/onchain-zine/"
 authors:
   - name: three.ws
     website: "https://three.ws"

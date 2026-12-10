@@ -2,7 +2,7 @@
   "slug": "onchain-zine",
   "name": "Onchain Zine",
   "kind": "art",
-  "description": "Lay out a miniature multi-page text zine with deterministic compact encoding.",
+  "description": "Static browser tool that wraps text in a SHA-256 hashed JSON envelope (content plus a fixed render label) with a 4,096-byte Solana v1 meter. It does no pagination, layout or compact encoding: the JSON is indented and createdAt varies per run.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,
